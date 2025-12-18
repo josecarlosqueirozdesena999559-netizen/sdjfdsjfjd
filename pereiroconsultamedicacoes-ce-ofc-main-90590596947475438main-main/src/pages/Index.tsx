@@ -8,7 +8,6 @@ import Header from '@/components/Header';
 import UBSCard from '@/components/UBSCard';
 import { UBS } from '@/types';
 import { getUBS, initializeStorage } from '@/lib/storage';
-import { ChatWidget } from '@/components/chat/ChatWidget';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 const Index = () => {
@@ -170,7 +169,6 @@ const Index = () => {
         </div>
       </section>
       
-      <ChatWidget />
     </div>
   );
 };
