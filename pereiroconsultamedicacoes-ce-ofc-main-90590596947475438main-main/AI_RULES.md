@@ -26,6 +26,7 @@ Este documento estabelece as diretrizes técnicas e o uso de bibliotecas para ma
 | **Notificações** | `useToast` (do shadcn/ui) e `Sonner` | Use o hook `useToast` (importado de `@/hooks/use-toast`) para feedback ao usuário (sucesso, erro, etc.). |
 | **Ícones** | `lucide-react` | Use apenas ícones do pacote `lucide-react`. |
 | **QR Code** | `qrcode` | Use o componente `QRCodeComponent` para gerar códigos QR. |
+| **Manipulação de Datas** | `date-fns` | Use `date-fns` para todas as operações de formatação e manipulação de datas. |
 
 ## 3. Estrutura e Convenções
 
